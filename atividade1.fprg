@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="atividade1"/>
+        <attribute name="authors" value="I1HN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-15 08:11:00 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTMzOzIwMjYtMDQtMTU7IjA3OjMzOjUyICI7MjI5OQ=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTMzOzIwMjYtMDQtMTU7IjA4OjExOjAwICI7MTsyMzk3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="inteiro" type="Integer" array="False" size=""/>
+            <output expression="&quot;exiba um numero&quot;" newline="True"/>
+            <input variable="inteiro"/>
+            <if expression="inteiro %2 ==0">
+                <then>
+                    <output expression="&quot;seu numero e par!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;seu numero e impar!&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
