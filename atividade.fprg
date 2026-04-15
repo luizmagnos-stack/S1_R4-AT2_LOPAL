@@ -4,22 +4,24 @@
         <attribute name="name" value="atividade"/>
         <attribute name="authors" value="I1HN"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-15 12:25:36 "/>
-        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTMzOzIwMjYtMDQtMTU7IjEyOjEyOjQ5ICI7MjI5OA=="/>
-        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTMzOzIwMjYtMDQtMTU7IjEyOjI1OjM2ICI7MTsyNDA2"/>
+        <attribute name="saved" value="2026-04-15 03:08:20 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTMzOzIwMjYtMDQtMTU7IjAyOjU0OjQ4ICI7MjMwMg=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTMzOzIwMjYtMDQtMTU7IjAzOjA4OjIwICI7MTsyNDAw"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="Altura" type="Real" array="False" size=""/>
-            <output expression="&quot;Insira sua altura:&quot;" newline="True"/>
-            <input variable="altura"/>
-            <if expression="altura &gt;=1.40">
+            <declare name="senhaReal, senhaInserida" type="String" array="False" size=""/>
+            <output expression="&quot;crie uma senha para se cadastrar:&quot;" newline="True"/>
+            <input variable="senhaReal"/>
+            <output expression="&quot;Digite novamente&quot;" newline="True"/>
+            <input variable="senhaInserida"/>
+            <if expression="senhaReal = senhaInserida">
                 <then>
-                    <output expression="&quot;Seu acesso foi liberado para usar o brinquedo!&quot;" newline="True"/>
+                    <output expression="&quot;Acesso permitido!&quot;" newline="True"/>
                 </then>
                 <else>
-                    <output expression="&quot;Seu acesso n&#227;o foi liberado para usar o brinquedo!&quot;" newline="True"/>
+                    <output expression="&quot;Acesso negado!&quot;" newline="True"/>
                 </else>
             </if>
         </body>
