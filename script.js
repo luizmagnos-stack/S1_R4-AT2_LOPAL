@@ -1,18 +1,5 @@
-let valor, desconto, cashback;
+let altura = Number(prompt("Digite a sua altura:"));
 
-valor = Number(prompt("Digite o valor da compra:"));
-
-if (isNaN(valor)) {
-    \alert("Você não digitou um número");
-
-} else if (valor >= 150) {
-    desconto = valor - (valor * 2 / 100)
-    alert(`A sua compra deu o valor de ${valor} reais e será descontado ${valor - desconto} um valor e tera um valor novo ${desconto}`);
-
-} else {
-    cashback = valor * 2 / 100;
-    alert(`A sua compra não ultrapassou os ${valor} reais, então voce recebera um cashback no valor de: ${cashback}`);
-}
-
-
-
+if(isNaN(altura)){alert("você não escrevou um número!")}
+else if (altura >=1.40){alert("você consegiu o acesso para o brinquedo!")}
+else { alert("você não atingiu a altura!")}
