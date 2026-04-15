@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="atividade1"/>
+        <attribute name="authors" value="I1HN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-15 10:00:59 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTMzOzIwMjYtMDQtMTU7IjA5OjE1OjA3ICI7MjMwMQ=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTMzOzIwMjYtMDQtMTU7IjEwOjAwOjU5ICI7MTsyNDAy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="valcompra, valdescontado, cashback" type="Real" array="False" size=""/>
+            <output expression="&quot;Digite o valor de compra:&quot;" newline="True"/>
+            <input variable="valcompra"/>
+            <if expression="valcompra &gt;=150">
+                <then>
+                    <assign variable="valdescontado" expression="valcompra - (valcompra * 2/100)"/>
+                    <output expression="&quot;Valor da compra foi descontado e agora tera seu novo valor:&quot; &amp;valdescontado" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="cashback" expression="valcompra * 2/100"/>
+                    <output expression="&quot;Sua compra n&#227;o passou dos 150 reais,com isso receber&#225; um cashback de:&quot;&amp;tofixed (cashback,2)" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
